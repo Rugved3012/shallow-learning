@@ -2,6 +2,8 @@
 
 **This pond can read your handwriting. The only thing it ever learned is the shape of its floor.**
 
+**[Draw a number in your browser →](https://shallow-learning.vercel.app)** No download, no account.
+
 Project 12/60 · Built by [Nikita Kaner](https://github.com/nikitaa679) and [Rugved Korhale](https://github.com/Rugved3012)
 
 ![A 7 is drawn on the water of a stone tank. Waves roll to ten lamps and the lamp of the 7 flares up. The tank is drained, one hill of the floor is pressed flat, and the pond has forgotten the 2, 3 and 7. The same drawing is now read as a 1.](docs/pond.webp)
@@ -57,7 +59,7 @@ Training one floor takes about half an hour on a laptop with an RTX 4050.
 
 ## Try it
 
-You need [Node.js](https://nodejs.org). On Windows, run `start.bat`. Anywhere else:
+It runs at [shallow-learning.vercel.app](https://shallow-learning.vercel.app). To run it on your own computer you need [Node.js](https://nodejs.org). On Windows, run `start.bat`. Anywhere else:
 
 ```
 cd web
