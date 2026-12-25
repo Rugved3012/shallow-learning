@@ -1,0 +1,16 @@
+All six PNGs are saved in [art/out/real/](art/out/real/), generated with the built-in image tool at its returned native resolution. All eight prompts are in [generation-prompts-02.md](art/briefs/generation-prompts-02.md).
+
+I inspected every image, checked the textures in 2 × 2 tiles, and verified the leaf’s transparency.
+
+| File | Resolution | Remaining weakness |
+|---|---:|---|
+| `photo.png` | 1536 × 1024 | The ten lamps are convincing, though slightly too uniform. |
+| `sandstone.png` | 1254 × 1254 | Chisel marks become recognizable when repeated. |
+| `sandstone-dark.png` | 1254 × 1254 | Algae patches reveal the repeat. Mineral marks are subtle. |
+| `floor-stone.png` | 1254 × 1254 | Slightly too sandy, with little visible algae. |
+| `sky.png` | 1774 × 887 | Horizontal wrap looks good, but the blue gradient feels unusually smooth. |
+| `leaf.png` | 1254 × 1254 | Fine edge fringing may show against dark water. |
+
+The stone joins look continuous at normal viewing size, although they are not pixel-perfect.
+
+No installations, commits, or project changes outside `art/`.

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shallow Learning by Nikita &amp; Rugved</title>
+  <meta name="description" content="Draw a number on the water. Waves carry it to ten lamps, and one of them gives the answer. The only thing this pond ever learned is the shape of its floor. Built by Nikita Kaner and Rugved Korhale.">
+  <meta name="author" content="Nikita Kaner and Rugved Korhale">
+  <meta name="theme-color" content="#13110F">
+  <meta property="og:title" content="Shallow Learning">
+  <meta property="og:description" content="A pond that reads your handwriting. The only thing it ever learned is the shape of its floor. Built by Nikita Kaner and Rugved Korhale.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shallow-learning.vercel.app/">
+  <meta property="og:image" content="https://shallow-learning.vercel.app/preview.jpg">
+  <meta property="og:image:alt" content="A stone tank at dusk with ten small oil lamps on the water. The lamp of the 7 burns high.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <canvas id="tank"></canvas>
+  <div id="numbers" aria-hidden="true"></div>
+  <div id="water" tabindex="0" role="application" aria-describedby="status"></div>
+  <div id="thumb" hidden></div>
+  <main>
+    <header>
+      <h1>Shallow Learning</h1>
+      <p class="lead">This pond can read. The only thing it ever learned is the shape of its floor.</p>
+      <p class="by">By <a href="https://github.com/nikitaa679" target="_blank" rel="noopener">Nikita Kaner</a> and <a href="https://github.com/Rugved3012" target="_blank" rel="noopener">Rugved Korhale</a></p>
+    </header>
+    <p id="status" role="status" aria-live="polite">Filling the tank…</p>
+    <div id="actions">
+      <button id="drain" class="main" disabled>Drain the tank</button>
+      <button id="again" hidden>Same drawing again</button>
+      <button id="restore" hidden>Put the floor back</button>
+      <button id="stranger" disabled>A stranger’s number</button>
+      <button id="how" class="quiet">How it works</button>
+    </div>
+  </main>
+  <dialog id="about" aria-labelledby="about-title">
+    <h2 id="about-title">How a pond can read</h2>
+    <p>Your drawing is a bump on the water. When you let go, it falls apart into waves. In this pond waves are faster where the water is deeper, so every hill and channel on the floor bends them a little.</p>
+    <p>We showed a simulated pond 55,000 handwritten digits. After every few digits we moved the floor a tiny bit, so that the right lamp was more likely to win the next time. That is how a neural network learns, but here the thing that learns is a floor.</p>
+    <p>The page calculates the same water while you watch. The lamp that was shaken the most is the answer. Only the waves choose it.</p>
+    <h3>What the page does for the pond</h3>
+    <p>It moves your drawing to the middle, gives it the usual size and corrects for the angle you see it at, so that it is like the digits the pond learned from. It draws the waves taller while they fade, and makes the flames differ more than the shaking does, so that you can see who is ahead.</p>
+    <h3>What “forgotten” means</h3>
+    <p>After every press the pond reads the same 200 numbers by strangers again. We call a number forgotten when it gets less than half of the ones it used to get.</p>
+    <p>This is an ideal pond: long, low waves, no wind, no friction. A real tank would need its own floor.</p>
+    <p class="made">Project 12/60, built by <a href="https://github.com/nikitaa679" target="_blank" rel="noopener">Nikita Kaner</a> and <a href="https://github.com/Rugved3012" target="_blank" rel="noopener">Rugved Korhale</a>. The pictures of stone, sky and fire are made with AI. <a href="https://github.com/Rugved3012/shallow-learning" target="_blank" rel="noopener">See the code and the results</a></p>
+    <form method="dialog"><button class="main">Back to the pond</button></form>
+  </dialog>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

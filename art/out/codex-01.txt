@@ -1,0 +1,12 @@
+Saved all four PNGs and `tank.json` in `art/out/` using the built-in image generator. The [generation prompts](art/briefs/generation-prompts.md) are also saved.
+
+| Picture | Remaining weakness |
+|---|---|
+| [Tank](art/out/tank.png) | Native resolution is 1254 × 1254. The steps look slightly too regular. |
+| [Floor](art/out/floor.png) | A few hairline cracks become recognizable when repeated. |
+| [Lamp](art/out/lamp.png) | The wick is slightly thick, but reads clearly at 40 × 40. |
+| [Stone](art/out/stone.png) | The grain is a little coarse for a subtle overlay. |
+
+The measured water rectangle is `[377, 313, 877, 941]`, within one pixel of the scaled plan. Both textures passed visual 2 × 2 tiling checks. The lamp has a transparent background.
+
+No installations, commits, or changes outside `art/`.

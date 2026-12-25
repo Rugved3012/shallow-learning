@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+dist/
+.env
+*.log
+.worktrees/
+web/tests/out/
+.vercel/
+/art/out/*.png

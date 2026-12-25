@@ -1,0 +1,23 @@
+{
+  "name": "shallow-learning",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A pond that reads your handwriting. The only thing trained is the shape of its floor.",
+  "author": "Rugved Korhale & Nikita Kaner",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/eczar": "^5.3.1",
+    "@fontsource/mukta": "^5.3.1"
+  }
+}

@@ -1,0 +1,7 @@
+Saved all three PNGs in `art/out/real/` and the [final prompts](art/briefs/generation-prompts-03.md). Inspected every generation at full size, verified the stone’s seamless edges and checked the flame alignment.
+
+| File | Size | What is still weak |
+|---|---|---|
+| [sky-above.png](art/out/real/sky-above.png) | 1254 × 1254 | Some foliage is slightly too blurred. |
+| [rock.png](art/out/real/rock.png) | 1254 × 1254 | A small crack is recognizable in repeated tiles. |
+| [flames.png](art/out/real/flames.png) | 1832 × 916 | The blue bases look slightly too uniform. |

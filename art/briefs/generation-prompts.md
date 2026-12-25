@@ -1,0 +1,15 @@
+## tank.png
+
+Sketch-to-render. Highest available native square resolution, 2880 x 2880. Preserve the supplied plan exactly pixel for pixel, especially the solid dark teal rectangle. Turn only grey bands into a stunningly real editorial travel drone photograph of an ancient Indian stepped bathing tank. Orthorectified nadir view straight down with zero perspective. Each band is one ring of hand-cut weathered basalt steps, concentric rectangular treads filling entire frame. Naturally staggered blocks of differing lengths, worn pale chipped edges, fine pitting, sparse thin moss in the joints. Dry grey-brown outer stone, each step darker and wetter toward the water. Tiny scatter of a few dry leaves and very few orange marigold petals near two corners. Soft even cool blue hour skylight after sunset, no sun or hard shadows. Keep water exactly x30%-70%, y25%-75%, perfectly straight vertical horizontal boundaries, flat absolutely uniform featureless solid dark teal, no reflections waves or gradient. No visible wall faces, horizon, people, lamps, boats, religious carvings, symbols or text. No mirrored textures or repeated blocks.
+
+## floor.png
+
+Square seamless repeating photographic material texture tile. Orthographic directly overhead real close photograph of dried Indian water tank floor, a thin veil of pale fine clay and dry silt over sandstone. Warm light earthy brown, delicate natural grain, just a few faint threadlike hairline cracks that taper out inside the image. Quiet subtle details. Completely even diffuse light across entire image, no vignette, no shadows, no relief or hills, no large cracks, no stones, no footprints, no plants, no text. Opposite edges must join invisibly on both axes.
+
+## lamp.png
+
+Square transparent PNG cutout, one real handmade Indian terracotta oil diya isolated, photographed precisely vertically from directly overhead. Round shallow clay bowl with a single distinct pinched spout pointing straight up at 12 o'clock. A little clear golden oil inside and short thick ivory twisted cotton wick resting in the spout, unlit, no fire smoke glow or soot. Warm russet matte fired clay, irregular hand formed rim, plain unadorned. Soft diffuse blue hour skylight. Real editorial product photo, sharp, bold readable silhouette even at 40 pixels. Center and fill 94 percent of height with full object in frame. No perspective tilt, no exterior wall visible, no cast shadow, no props, no text or background. Strict alpha mask. All pixels outside object must have zero opacity, especially above and around wick. No haze, no semi-transparent lighting, no shadow whatsoever. Short wick covers only lip.
+
+## stone.png
+
+Square perfectly seamless tileable photographic texture for overlay, straight-down macro photograph of a single continuous expanse of dry foot-worn basalt. Mid grey-brown with subtle warm undertones, fine tight stone grain and tiny pores only, restrained contrast. True natural travel photography detail. Uniform neutral diffuse illumination edge to edge. No joints, veins, cracks, stains, large marks, objects, shadows, vignette or text. Opposite edges match for invisible repetition in both directions.
